@@ -7,6 +7,7 @@
 | 目录 | 功能 | 适用场景 | 依赖 | 状态 |
 |---|---|---|---|---|
 | [skills/pdf-literature-to-md](skills/pdf-literature-to-md/README.md) | 批量 PDF 转 AI 易读 Markdown（MinerU 解析 + 页眉清理 + 段落合并 + 首页元信息归集） | 重建文献 md 库、批量解析论文与电子书、扫描件分块转换 | MinerU 4.x、Python 3.10+、Windows | 稳定 v3 |
+| [skills/pdf-paper-to-md-lite](skills/pdf-paper-to-md-lite/README.md) | 轻量本地 PDF 论文转 Markdown（PyMuPDF + 规则 + RapidOCR 轻量 OCR + 图表截图 + 桌面界面/命令行） | 无 GPU 或不想部署重型模型时快速转论文、扫描页 OCR、批量转换、论文不外传 | PyMuPDF、RapidOCR + onnxruntime（可选 Tesseract）、Python 3.10+（推荐 3.12）、Windows | v1 |
 
 ## 目录规范
 

@@ -4,3 +4,5 @@ __pycache__/
 _tmp/
 _reports/
 .DS_Store
+.venv/
+output/
